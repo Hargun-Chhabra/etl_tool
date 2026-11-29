@@ -1,6 +1,6 @@
 # Community and Internal Use License (CIUL)
 
-**Version 0.1**
+**Version 0.2**
 
 Copyright © 2026 Hargun Chhabra
 
@@ -104,7 +104,27 @@ Users may not knowingly circumvent these restrictions through intermediaries, su
 
 Separating the Software from a commercial product through APIs, microservices, containers, remote processes, or other technical boundaries does not, by itself, authorize otherwise restricted use of the Software.
 
-### 4.6 Internal Use Exception
+### 4.6 Customer-Hosted Commercial Wrappers and Indirect Commercial Exploitation
+
+Without Commercial Authorization, no individual or organization exercising rights granted under this License may commercially develop, market, license, sell, distribute, or provide a wrapper, frontend, connector, management platform, orchestration layer, integration, or other product or service specifically designed or marketed to deliver, expose, extend, or monetize the functionality of the Software to external customers where that functionality constitutes a material part of the commercial offering.
+
+This restriction includes arrangements in which:
+
+- Customers are instructed, encouraged, or required to independently download, install, deploy, or maintain the Software as part of a commercial offering.
+- The Software operates on infrastructure owned, leased, controlled, or managed by the customer or another third party, including on-premises, private cloud, and customer-managed environments.
+- A commercial provider supplies only a proprietary wrapper, user interface, API gateway, connector, plugin, orchestration layer, or management service while the customer separately obtains the Software.
+- The Software is supplied without charge while fees are collected for access to associated functionality, integrations, subscriptions, bundled products, or other services that materially depend on the Software.
+- Commercial consideration is collected by an affiliate, reseller, intermediary, contractor, or other third party as part of such an arrangement.
+
+The absence of direct redistribution, modification, hosting, ownership of the deployment infrastructure, or direct charges for the Software does not, by itself, exempt an otherwise restricted commercial arrangement from the requirement to obtain Commercial Authorization.
+
+A customer's permitted Internal Use does not confer Commercial Authorization upon a commercial provider. A customer's independently compliant Internal Use remains permitted and does not become prohibited solely because a third party violates this License.
+
+This section does not prohibit genuinely independent, general-purpose software, infrastructure, or services merely because they are compatible with or incidentally interact with the Software. It does not prohibit an organization from developing or commissioning custom integrations exclusively for its own permitted Internal Use, provided that any contractor accessing the Software acts solely on behalf of that organization for that purpose and does not separately commercialize a Software-dependent product or service for external customers.
+
+These restrictions apply only to the extent that the relevant activities require authorization under applicable intellectual property law or are subject to enforceable obligations accepted by the relevant party. Nothing in this section restricts independently available legal rights.
+
+### 4.7 Internal Use Exception
 
 Nothing in this section prohibits permitted Internal Use, including:
 
@@ -159,7 +179,7 @@ Independent software that merely communicates with the Software through a standa
 
 Nothing in this License requires disclosure of unrelated independent software solely because it communicates with the Software.
 
-However, this provision does not authorize Commercial Exploitation of the Software itself where Commercial Authorization is otherwise required.
+However, this provision does not authorize Commercial Exploitation of the Software itself where Commercial Authorization is otherwise required. The independent status of a wrapper or integration does not exempt a party exercising rights under this License from the restrictions in Sections 4.5 and 4.6. Nothing in those sections automatically makes independent software a Derivative Work or requires disclosure of its source code.
 
 ### 5.5 Contributions
 

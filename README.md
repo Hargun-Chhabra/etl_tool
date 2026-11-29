@@ -4,7 +4,7 @@ This tool is currently under development and is being made for ETL tasks. Extrac
 
 ## License
 
-This project is source-available under the **Community and Internal Use License (CIUL) v1.0**.
+This project is source-available under the **Community and Internal Use License (CIUL) v0.2**.
 
 ### Free Use
 
